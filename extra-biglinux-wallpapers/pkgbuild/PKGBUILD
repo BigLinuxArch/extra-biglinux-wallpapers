@@ -1,14 +1,14 @@
 # Maintainer: Bruno Goncalves <bigbruno@gmail.com>
 
 pkgname=extra-biglinux-wallpapers
-pkgver=$(date +%y.%m.%d)
-pkgrel=$(date +%H%M)
+pkgver=24.11.11
+pkgrel=0326
 depends=('kimageformats')
 arch=('any')
 license=('GPL')
 url="https://github.com/biglinux/extra-biglinux-wallpapers"
 pkgdesc="Extra wallpapers to BigLinux"
-source=("git+https://github.com/biglinux/extra-biglinux-wallpapers.git")
+source=("git+https://github.com/biglinux/extra-biglinux-wallpapers.git#branch=stable-2024-11-11_00-22")
 makedepends=("git")
 md5sums=(SKIP)
 
